@@ -23,7 +23,7 @@ A full-stack market simulation platform for studying trading strategies and mark
 
 [View Repository](https://github.com/abhisheksingh063/market-microstructure-ai)
 
-### 2. AI IT Support Agent
+### 2. IT Support Platform
 An AI-powered IT support system combining Retrieval-Augmented Generation, role-based access control and automated support workflows.
 
 **Tech:** Python, FastAPI, React, PostgreSQL, ChromaDB, JWT, RAG
@@ -65,7 +65,7 @@ An AI-driven healthcare decision-support prototype focused on early readmission 
 
 - [LinkedIn](YOUR_LINKEDIN_URL)
 - [GitHub](https://github.com/abhisheksingh063)
-- Email: YOUR_EMAIL
+- Email: abhisin.0063@gmail.com
 
 ---
 
